@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing Detector</title>
+</head>
+<body>
+
+    <h1>Phishing URL Detector</h1>
+
+    <form method="POST" action="/predict">
+        <input type="text" name="url" placeholder="Enter URL" required>
+        <button type="submit">Check URL</button>
+    </form>
+
+    {% if prediction %}
+        <h2>{{ prediction }}</h2>
+    {% endif %}
+
+</body>
+</html>
